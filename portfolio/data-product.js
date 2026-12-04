@@ -238,24 +238,12 @@ Object.assign(window.CASES, {
         paras: [
           '개발 수정 요청을 우선순위로 나눈 문서를 만들고, 하루 이상 걸리는 일이면 알려 달라는 규칙으로 개발자와 조율했어요. 화면은 Figma에서 Ready to Dev 단위(3.0.1, 3.0.2)로 넘기고, 말로 설명하기 어려운 흐름은 HTML 프로토타입으로 만들어 직접 눌러 보게 했습니다. 프로토타입은 40개가 넘어요.',
           '정산도 문서로 정리했어요. 계약 연봉을 입력하면 청구가 등록되고 다음 날 자동 결제되는 어드민 정산 로직입니다.'
-        ],
-        blocks: [
-          { type: 'gallery', items: [
-            { src: 'assets/opt/p-flexwork-mypage.jpg', alt: '플렉스웍 마이페이지 프로토타입', caption: '전문가 마이페이지 프로토타입. 추천 업무, 지원 현황, 프로필 완성도' },
-            { src: 'assets/opt/p-flexwork-onboard.jpg', alt: '플렉스웍 온보딩 프로토타입', caption: '전문가 등록 온보딩 프로토타입' }
-          ] }
         ]
       },
       {
         title: '가입에서 전문가 등록까지 한 사용자 상태로 맞췄어요',
         paras: [
           '가입, 온보딩, 프로필, 전문가 등록이 각자 다른 기능처럼 보였어요. 사용자는 다음에 무엇을 하면 되는지 알기 어려웠습니다. 사이드바에서 현재 상태와 다음 행동을 같은 방식으로 보여 주고, 평가받는다는 인상을 주던 문구를 덜어냈어요.'
-        ],
-        blocks: [
-          { type: 'gallery', items: [
-            { src: 'assets/opt/flexwork-auth.jpg', alt: '플렉스웍 로그인과 가입 화면', caption: '가입 화면' },
-            { src: 'assets/opt/flexwork-onboarding.jpg', alt: '플렉스웍 온보딩 화면', caption: '온보딩 화면' }
-          ] }
         ]
       }
     ]
